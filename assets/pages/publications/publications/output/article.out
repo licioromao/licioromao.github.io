@@ -1,0 +1,166 @@
+~~~
+    <article class="paper">
+      <p class="paper-title">A data-driven approach for safety quantification of non-linear stochastic systems with unknown additive noise distribution</p>
+      <p class="paper-authors">Frederik Baymler Mathiesen, Licio Romao, Simeon C. Calvert, Luca Laurenti, Alessandro Abate</p>
+      <p><em>Automatica</em>, 2026. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/MRCLA24.pdf">PDF</a> <a href="https://doi.org/10.1016/j.automatica.2026.113187">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@article&#123;MRCLA24,
+ pages         = &#123;113187&#125;,
+ doi           = &#123;10.1016/j.automatica.2026.113187&#125;,
+ author        = &#123;Mathiesen, Frederik Baymler and Romao, Licio and Calvert, Simeon C. and Laurenti, Luca and Abate, Alessandro&#125;,
+ year          = &#123;2026&#125;,
+ volume        = &#123;193&#125;,
+ journal       = &#123;Automatica&#125;,
+ title         = &#123;A data-driven approach for safety quantification of non-linear stochastic systems with unknown additive noise distribution&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Data-driven memory-dependent abstractions of dynamical systems via a Cantor-Kantorovich metric</p>
+      <p class="paper-authors">Adrien Banse, Licio Romao, Alessandro Abate, Raphaël M. Jungers</p>
+      <p><em>IEEE Transactions on Automatic Control</em>, 2025. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/BRAJ24b.pdf">PDF</a> <a href="https://doi.org/10.1109/TAC.2025.3582534">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@article&#123;BRAJ24b,
+ number        = &#123;12&#125;,
+ pages         = &#123;8092--8103&#125;,
+ doi           = &#123;10.1109/TAC.2025.3582534&#125;,
+ author        = &#123;Banse, Adrien and Romao, Licio and Abate, Alessandro and Jungers, Raphaël M.&#125;,
+ year          = &#123;2025&#125;,
+ volume        = &#123;70&#125;,
+ journal       = &#123;IEEE Transactions on Automatic Control&#125;,
+ title         = &#123;Data-driven memory-dependent abstractions of dynamical systems via a Cantor-Kantorovich metric&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Enhancing Data-Driven Stochastic Control via Bundled Interval MDP</p>
+      <p class="paper-authors">Rudi Coppola, Andrea Peruffo, Licio Romao, Alessandro Abate, Manuel Mazo Jr.</p>
+      <p><em>IEEE Control Systems Letters</em>, 2024. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/CPRAM24.pdf">PDF</a> <a href="https://doi.org/10.1109/LCSYS.2024.3417852">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@article&#123;CPRAM24,
+ groups        = &#123;My papers&#125;,
+ pages         = &#123;2069--2074&#125;,
+ author        = &#123;Coppola, Rudi and Peruffo, Andrea and Romao, Licio and Abate, Alessandro and Mazo, Jr., Manuel&#125;,
+ journal       = &#123;IEEE Control Systems Letters&#125;,
+ title         = &#123;Enhancing Data-Driven Stochastic Control via Bundled Interval MDP&#125;,
+ doi           = &#123;10.1109/LCSYS.2024.3417852&#125;,
+ issn          = &#123;2475-1456&#125;,
+ year          = &#123;2024&#125;,
+ volume        = &#123;8&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">On the Exact Feasibility of Convex Scenario Programs With Discarded Constraints</p>
+      <p class="paper-authors">Licio Romao, Antonis Papachristodoulou, Kostas Margellos</p>
+      <p><em>IEEE Transactions on Automatic Control</em>, 2023. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RPM23.pdf">PDF</a> <a href="https://doi.org/10.1109/tac.2022.3165320">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@article&#123;RPM23,
+ groups        = &#123;My papers, DTU-app, Research-bakground&#125;,
+ number        = &#123;4&#125;,
+ pages         = &#123;1986--2001&#125;,
+ doi           = &#123;10.1109/tac.2022.3165320&#125;,
+ author        = &#123;Romao, Licio and Papachristodoulou, Antonis and Margellos, Kostas&#125;,
+ year          = &#123;2023&#125;,
+ volume        = &#123;68&#125;,
+ journal       = &#123;IEEE Transactions on Automatic Control&#125;,
+ title         = &#123;On the Exact Feasibility of Convex Scenario Programs With Discarded Constraints&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Probabilistic feasibility guarantees for convex scenario programs with an arbitrary number of discarded constraints</p>
+      <p class="paper-authors">Licio Romao, Kostas Margellos, Antonis Papachristodoulou</p>
+      <p><em>Automatica</em>, 2023. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RMP23.pdf">PDF</a> <a href="https://doi.org/10.1016/j.automatica.2022.110601">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@article&#123;RMP23,
+ groups        = &#123;My papers&#125;,
+ pages         = &#123;110601&#125;,
+ doi           = &#123;10.1016/j.automatica.2022.110601&#125;,
+ author        = &#123;Romao, Licio and Margellos, Kostas and Papachristodoulou, Antonis&#125;,
+ year          = &#123;2023&#125;,
+ volume        = &#123;149&#125;,
+ journal       = &#123;Automatica&#125;,
+ title         = &#123;Probabilistic feasibility guarantees for convex scenario programs with an arbitrary number of discarded constraints&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Robust Control for Dynamical Systems with Non-Gaussian Noise via Formal Abstractions</p>
+      <p class="paper-authors">Thom Badings, Licio Romao, Alessandro Abate, David Parker, Hasan A. Poonawala, Marielle Stoelinga, Nils Jansen</p>
+      <p><em>Journal of Artificial Intelligence Research</em>, 2023. Journal extension of a 2022 AAAI Distinguished Paper.</p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/BRAPPSJ23.pdf">PDF</a> <a href="https://doi.org/10.1613/jair.1.14253">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@article&#123;BRAPPSJ23,
+ groups        = &#123;My papers&#125;,
+ pages         = &#123;341--391&#125;,
+ author        = &#123;Badings, Thom and Romao, Licio and Abate, Alessandro and Parker, David and Poonawala, Hasan A. and Stoelinga, Marielle and Jansen, Nils&#125;,
+ journal       = &#123;Journal of Artificial Intelligence Research&#125;,
+ title         = &#123;Robust Control for Dynamical Systems with Non-Gaussian Noise via Formal Abstractions&#125;,
+ doi           = &#123;10.1613/jair.1.14253&#125;,
+ issn          = &#123;1076-9757&#125;,
+ year          = &#123;2023&#125;,
+ volume        = &#123;76&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Subgradient averaging for multi-agent optimisation with different constraint sets</p>
+      <p class="paper-authors">Licio Romao, Kostas Margellos, Giuseppe Notarstefano, Antonis Papachristodoulou</p>
+      <p><em>Automatica</em>, 2021. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RMNP21.pdf">PDF</a> <a href="https://doi.org/10.1016/j.automatica.2021.109738">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@article&#123;RMNP21,
+ groups        = &#123;My papers, DTU-app, Distributed-control, Research-bakground&#125;,
+ pages         = &#123;109738&#125;,
+ doi           = &#123;10.1016/j.automatica.2021.109738&#125;,
+ author        = &#123;Romao, Licio and Margellos, Kostas and Notarstefano, Giuseppe and Papachristodoulou, Antonis&#125;,
+ year          = &#123;2021&#125;,
+ volume        = &#123;131&#125;,
+ month         = &#123;sep&#125;,
+ journal       = &#123;Automatica&#125;,
+ title         = &#123;Subgradient averaging for multi-agent optimisation with different constraint sets&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Distributed Actuator Selection: Achieving Optimality via a Primal-Dual Algorithm</p>
+      <p class="paper-authors">Licio Romao, Kostas Margellos, Antonis Papachristodoulou</p>
+      <p><em>IEEE Control Systems Letters</em>, 2018. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RMP18.pdf">PDF</a> <a href="https://doi.org/10.1109/lcsys.2018.2849611">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@article&#123;RMP18,
+ groups        = &#123;My papers, DTU-app, Distributed-control, Research-bakground&#125;,
+ pages         = &#123;779--784&#125;,
+ author        = &#123;Romao, Licio and Margellos, Kostas and Papachristodoulou, Antonis&#125;,
+ month         = &#123;oct&#125;,
+ journal       = &#123;IEEE Control Systems Letters&#125;,
+ title         = &#123;Distributed Actuator Selection: Achieving Optimality via a Primal-Dual Algorithm&#125;,
+ publisher     = &#123;Institute of Electrical and Electronics Engineers (&#123;IEEE&#125;)&#125;,
+ number        = &#123;4&#125;,
+ doi           = &#123;10.1109/lcsys.2018.2849611&#125;,
+ year          = &#123;2018&#125;,
+ volume        = &#123;2&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~

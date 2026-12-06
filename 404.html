@@ -1,46 +1,41 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
   
   <link rel="stylesheet" href="/css/franklin.css">
-  <link rel="icon" href="/assets/dtu-logo.jpeg" type="image/x-icon">
-   <title>404</title>  
-  <nav>
-    <div class="nav-name">
-      <span class="full-content">
-	          <img src="/assets/dtu-logo.jpeg" alt="DTU logo" class="logo">
-            Licio Romao - Assistant Professor<br>
-            Technical University of Denmark (DTU)
-      </span>
-      <span class="short-content">
-	          <img src="/assets/dtu-logo.jpeg" alt="DTU logo" class="logo">
-            Licio Romao<br>
-            Assistant Professor
-      </span>
-	  </div>
-    <div class="nav-links">
-       <a href="/">Home</a>
-       <a href="/pages/publications">Publications</a>
-       <a href="/pages/teaching">Teaching</a>
-       <a href="/pages/contact">Contact</a>
-       <!-- <button id="theme-toogle" onclick="toggleTheme()" class="theme-button"></button> -->
-       <img id="theme-toggle" src="/assets/light-theme.png" alt="Toogle Theme" onclick="toggleTheme()" style="cursor: pointer;">
-	  </div>
-
-    <div class="hamburger-menu" onclick="toggleNav()">&#9776;</div>
-    <script src="/assets/js/hamburger_menu.js"></script>
-    <!-- Add more links here -->
-  <script src="/assets/js/hamburger_menu.js"></script>
-  </nav>
-  <script src="/assets/js/theme_buttom.js"></script> 
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'/%3E">
+  <title>404</title>
+  <script defer src="/assets/js/site.js"></script>
 </head>
 <body>
-
-<!-- Content appended here -->
-<script src="/assets/js/button_func.js"></script>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="mobile-home" href="/">Licio Romao</a>
+      <button id="menu-button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <div class="nav-group">
+          <h2>About</h2>
+          <a href="/">Home</a>
+          <a href="/pages/biography/">Biography</a>
+          <a href="/pages/awards/">Awards</a>
+          <a href="/pages/contact/">Contact</a>
+        </div>
+        <div class="nav-group">
+          <h2>Research</h2>
+          <a href="/pages/publications/">Publications</a>
+          <a href="/pages/funding/">Funding</a>
+        </div>
+        <div class="nav-group">
+          <h2>Teaching</h2>
+          <a href="/pages/teaching/">Courses</a>
+        </div>
+        <button id="theme-button" aria-pressed="false">Dark mode</button>
+      </nav>
+    </aside>
+    <main id="content">
 <div class="franklin-content">
 <div style="margin-top: 40px; font-size: 40px; text-align: center;">
 
@@ -67,11 +62,13 @@
 </div>
 
 <div class="page-foot">
-    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Licio Romao. Last modified: October 07, 2024.
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Licio Romao. Last modified: November 25, 2024.
     Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
 </div>
 </div><!-- CONTENT ENDS HERE -->
     
     
+    </main>
+  </div>
   </body>
 </html>

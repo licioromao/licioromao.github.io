@@ -1,0 +1,17 @@
+~~~
+    <article class="paper">
+      <p class="paper-title">Projeto de Filtros para Sistemas Lineares com Critérios H-2, H-infinito e H-infinito em Faixas de Frequência por meio de Desigualdades Matriciais</p>
+      <p class="paper-authors">Lício Bruno Ribeiro Rodrigues Romão</p>
+      <p><em>University of Campinas (UNICAMP)</em>, 2017. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/Romao17.pdf">PDF</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@mastersthesis&#123;Romao17,
+ groups        = &#123;My papers&#125;,
+ school        = &#123;University of Campinas (UNICAMP)&#125;,
+ author        = &#123;Romão, Lício Bruno Ribeiro Rodrigues&#125;,
+ year          = &#123;2017&#125;,
+ title         = &#123;Projeto de Filtros para Sistemas Lineares com Critérios H-2, H-infinito e H-infinito em Faixas de Frequência por meio de Desigualdades Matriciais&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~

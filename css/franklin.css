@@ -1,641 +1,247 @@
-/* ==================================================================
-    VARIABLES
-================================================================== */
-
+@font-face {
+  font-family: "Pontano Sans";
+  src: url("/assets/fonts/pontano-sans.ttf") format("truetype");
+  font-weight: 300 700;
+  font-display: swap;
+}
 :root {
-  --block-background: hsl(0, 0%, 94%);
-  --output-background: hsl(0, 0%, 98%);
-  --small: 14px;
-  --normal: 19px;
-  --text-color: hsv(0, 0%, 20%);
+  --ink: #111;
+  --page: #fff;
+  --rail: #f5f5f3;
+  --rule: #ccccca;
+  --nav-link: #244b73;
+  --link: #305c85;
+  --muted: #585b60;
+  --heading: #214796;
+  --section-strip: #e4ecfa;
+  --current-marker: #a34639;
+  --topic-highlight: #f1d7d7;
+  color-scheme: light;
 }
-
-/* ==================================================================
-    DEFAULT FONT AND LAYOUT
-================================================================== */
-
-html {
-  font-family: Helvetica, Arial, sans-serif;
-  font-size: 12pt;
-  margin-left: 0pt;
-  padding: 0px 0px 0px 0px;
-  color: var(--text-color);
-  background-color: rgba(21, 21, 140, 0.05);
-  margin-top: 0px;
-  margin-left: 0px;
-  margin-right: 0px;
+:root.dark {
+  --ink: #e5e6e8;
+  --page: #1c2026;
+  --rail: #242930;
+  --rule: #484f58;
+  --nav-link: #a4cafd;
+  --link: #a4cafd;
+  --muted: #b6bbc3;
+  --heading: #a8c8ff;
+  --section-strip: #2b384e;
+  --current-marker: #e99587;
+  --topic-highlight: #344861;
+  color-scheme: dark;
 }
-
-/* ==================================================================
-   User-defined styles 
-================================================================== */
-
-/* If we want to write a justified text using markodown notation  */
-.justify-text{
-	text-align: justify;
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 16px/1.3 "Pontano Sans", Arial, sans-serif;
 }
-
-/* Style of the line separating the footnote */
-
-hr.footnote-line {
-  border: 0;
-  height: 1px;
-  background: rgba(47,62,234,0.85);
-  background-image: linear-gradient(to right, #ccc, #333, #ccc);
-  margin-top: 20px;
+.layout {
+  display: grid;
+  grid-template-columns: 9.25rem minmax(0, 1fr);
+  max-width: 1100px;
+  margin: 24px auto 16px;
 }
-
-.footnote-links {
-  margin-top: 20px;
-  margin-bottom: 2px;
-  text-align: center;
-}
-
-/* This line below creates the style of the navigation bar */
-
-.nav-name .logo {
-  width: 50px;
-  height: auto;
-  margin-right: 10px;
-  border-radius: 10%;
-  margin-top: 0px;
-}
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: rgba(47,62,234,0.85);
-  color: #eef3f5;
-  padding: 10px 20px 25px 10px;
-}
-
-.nav-name .full-content{
-  display: flex;
-  align-items: center;
-}
-
-.nav-name .short-content {
-  display: none;
-}
-
-.nav-links {
-  display: flex;
-  gap: 30px;
-}
-
-.nav-links a {
+.sidebar {
+  padding: .5em 20px 0 8px;
+  border-right: 1px solid var(--rule);
   text-align: right;
-  margin-top: 10px;
 }
-
-nav a:link, a:visited {
-  color: #eef3f5;
-  text-decoration: none;
+.sidebar h2 {
+  margin: .8em 0 0;
+  padding: .2em 0 .1em;
+  font-size: 1em;
+  border-bottom: 1px solid var(--muted);
 }
-
-nav a:hover, a:active {
-  color: #eef3f5;
-  text-decoration: underline;
-}
-
-.hamburger-menu {
-  display: none;
-}
-
-.nav-links img#theme-toggle {
-  width: 25px;
-  height: auto;
-  margin-left: 2px;
-  margin-top: 5px;
-}
-
-/* Style for announcements: prospective students */
-body.light-mode .prospective-students {
-  border: 1px dashed rgba(47,62,234,0.85);
-  background-color: rgba(179, 179, 54, 0.2);
-  margin-bottom: 10px;
-  margin-block-end: 10px;
-  padding: 10px;
-  border-radius: 10px;
-}
-
-body.dark-mode .prospective-students {
-  border: 1px dashed rgba(47, 72, 234, 0.85);
-  background-color: rgba(3, 43, 244, 0.585);
-  margin-bottom: 10px;
-  margin-block-end: 10px;
-  padding: 10px;
-  border-radius: 10px;
-}
-
-
-/* The styles below are used for the publications */
-
-body.light-mode .paper {
-  border: 1px dashed #000000;
-  background-color: rgba(0, 0, 0, 0.1);
-  margin-bottom: 10px;
-  margin-block-end: 10px;
-  padding: 10px;
-}
-
-body.dark-mode .paper {
-  border: 1px dashed rgba(47, 72, 234, 0.85);
-  background-color: rgba(3, 43, 244, 0.342);
-  margin-bottom: 10px;
-  margin-block-end: 10px;
-  padding: 10px;
-}
-
-.paper-title {
-  margin: 0;
-  font-weight: bold;
-}
-
-.paper-authors {
-  margin: 0;
-}
-
-.paper-venue {
-  margin: 0;
-}
-
-body.light-mode .paper-code {
-  white-space: pre-wrap;
-  background-color: #f0f0f0;
-  border: 1px solid #8c1515;
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 9pt;
-  padding: 10px;
-  border-radius: 5px;
-  overflow-x: auto;
-  line-height: 1;
-}
-
-body.dark-mode .paper-code {
-  white-space: pre-wrap;
-  border: 1px dashed rgba(47, 72, 234, 0.85);
-  background-color: rgba(3, 43, 244, 0.342);
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 9pt;
-  padding: 10px;
-  border-radius: 5px;
-  overflow-x: auto;
-  line-height: 1;
-}
-
-.paper-pdf-button {
-  margin-top: 10px;
-}
-
-.paper-award {
-  color: #8c1515;
-}
-
-.paper-venue-name {
-  /* color: #8c1515; */
-  font-style: italic;
-}
-
-/* Student feedback */
-body.light-mode .student-feedback {
-  border: 1px dashed #8c1515;
-  background-color: rgba(0, 0, 0, 0.1);
-  margin-bottom: 10px;
-  margin-block-end: 10px;
-  padding: 10px;
-}
-
-body.dark-mode .student-feedback {
-  border: 1px dashed rgba(47, 72, 234, 0.85);
-  background-color: rgba(3, 43, 244, 0.342);
-  margin-bottom: 10px;
-  margin-block-end: 10px;
-  padding: 10px;
-}
-
-body.light-mode .theme-button {
-  background-image: url('/assets/light-theme.png');
-  background-size: cover;
-  width: 30px;
-  height: auto;
-  cursor: pointer;
-}
-
-body.dark-mode .theme-button {
-  background-image: url('/assets/dark-theme.png');
-  background-size: cover;
-  width: 30px;
-  height: auto;
-  cursor: pointer;
-}
-
-body.light-mode .course-title {
-  font-size: 14pt;
-  color: #8c1515;
-  font-weight: bold;
-  margin-bottom: 1em;
-  border-bottom: 2px solid #8c1515;
-  padding-bottom: 0.5em;
-}
-
-body.dark-mode .course-title {
-  font-size: 14pt;
-  color: rgba(47, 72, 234, 0.85);
-  font-weight: bold;
-  margin-bottom: 1em;
-  border-bottom: 1px dashed rgba(47, 72, 234, 0.85);
-  /* border-bottom: 2px solid #8c1515; */
-  padding-bottom: 0.5em;
-}
-
-
-/* Styles for the light and dark mode */
-body.light-mode {
-  background-color: #f0f0f0;
-  color: #000000;
-}
-
-nav.light-mode {
-  background-color: #f0f0f0;
-  color: #000000;
-}
-
-body.dark-mode {
-  background-color: #000000;
-  color: #f0f0f0;
-}
-
-nav.dark-mode {
-  background-color: #000000;
-  color: #f0f0f0;
-}
-
-.nav-links img {
-  width: auto;
-  height: 25px;
-  cursor: pointer;
-}
-
-/* button#theme-toggle:hover {
-  background-color: #ccc;
-} */
-
-/* ==================================================================
-    BASIC GRID FOR PROFILE PIC
-================================================================== */
-
-.franklin-content .row {
-  display: block;
-}
-
-.franklin-content .left {
-  float: left;
-  margin-right: 15px;
-}
-
-.franklin-content .right {
-  float: right;
-}
-
-.franklin-content .container img {
-  width: auto;
-  padding-left: 0;
-  border-radius: 10px;
-}
-
-.franklin-content .footnote {
-  position: relative;
-  top: -0.5em;
-  font-size: 70%;
-}
-
-/* ==================================================================
-    FOOT / COPYRIGHT
-================================================================== */
-
-.franklin-content .page-foot a {
-  text-decoration: none;
-  color: #a6a2a0;
-  text-decoration: underline;
-}
-
-.page-foot {
-  font-size: 80%;
-  font-family: Arial, serif;
-  color: #a6a2a0;
-  text-align: center;
-  margin-top: 6em;
-  border-top: 1px solid lightgrey;
-  padding-top: 2em;
-  margin-bottom: 4em;
-}
-
-/* ==================================================================
-    TEXT GEOMETRY
-================================================================== */
-.franklin-toc li {
-  /* Avoid clickable elements being too close together. */
-  margin: 0.6rem 0;
-}
-
-.franklin-content {
-  text-align: justify;
-  position: relative;
-  width: 90%;
-  /* box-sizing: content-box;  */
-  padding-left: 5%;
-  padding-right: 20%;
-  line-height: 1.35em;
-}
-
-/* On narrow screens, fix content width to a max value. */
-@media (max-width: 619px) {
-  .nav-name .full-content {
-    display: none;
-  }
-  .nav-name .short-content {
-    display: flex;
-    align-items: center;
-  }
-
-  .nav-links {
-    display: none;
-    flex-direction: column;
-    text-align: right;
-    margin-right: 0px;
-    padding: 0px 0px 0px 50px;
-  }
-
-  .nav-links a {
-    display: block;
-    margin-top: 10px 0;
-  }
- 
-  .nav-links.show {
-    display: block;
-  }
-
-  .hamburger-menu {
-    display: block;
-    cursor: pointer;
-    font-size: 24px;
-    padding: 0px 0px 0px 0px;
-  }
-
-  .nav-links img#theme-toggle {
-    width: 30px;
-    height: auto;
-    margin-top: 10px;
-  }
-
-
-  .franklin-content {
-    width: 80%;
-    padding-left: 5%;
-    padding-right: 5%;
-  }
-}
-
-@media (min-width: 620px) and (max-width: 900px) {
-  .nav-links{
-    display: flex;
-    gap: 10px
-  }
-}
-
-/* ==================================================================
-    TITLES
-================================================================== */
-
-.franklin-content h1 { font-size: 24px; }
-.franklin-content h2 { font-size: 22px; }
-.franklin-content h3 { font-size: 20px; }
-
-.franklin-content h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  text-align: left;
-}
-
-.franklin-content h1 {
-  padding-bottom: 0.5em;
-  border-bottom: 3px double lightgrey;
-  margin-top: 1.5em;
-  margin-bottom: 1em;
-}
-
-.franklin-content h2 {
-  padding-bottom: 0.3em;
-  border-bottom: 1px solid lightgrey;
-  margin-top: 2em;
-  margin-bottom: 1em;
-}
-
-.franklin-content h1 a { color: inherit; }
-.franklin-content h1 a:hover { text-decoration: none; }
-.franklin-content h2 a { color: inherit; }
-.franklin-content h2 a:hover { text-decoration: none; }
-.franklin-content h3 a { color: inherit; }
-.franklin-content h3 a:hover { text-decoration: none; }
-.franklin-content h4 a { color: inherit; }
-.franklin-content h4 a:hover { text-decoration: none; }
-.franklin-content h5 a { color: inherit; }
-.franklin-content h5 a:hover { text-decoration: none; }
-.franklin-content h6 a { color: inherit; }
-.franklin-content h6 a:hover { text-decoration: none; }
-
-.franklin-content table {
-  margin-left: auto;
-  margin-right: auto;
-  border-collapse: collapse;
-  text-align: center;
-}
-
-.franklin-toc ol ol {
-  list-style-type: lower-alpha;
-}
-
-.franklin-content th,
-td {
-  font-size: var(--small);
-  padding: 10px;
-  border: 1px solid black;
-}
-
-.franklin-content blockquote {
-  background: var(--block-background);
-  border-left: 7px solid #a8a8a8;
-  margin: 1.5em 10px;
-  padding: 0.5em 10px;
-  font-style: italic;
-}
-
-.franklin-content blockquote p {
-  display: inline;
-}
-
-/* ==================================================================
-    GENERAL FORMATTING
-================================================================== */
-
-/* Spacing between bullet points. */
-.franklin-content li p {
-  margin: 10px 0;
-}
-
-.franklin-content a {
-  color: #004de6;
-  text-decoration: none;
-}
-
-.franklin-content a:hover {
-  text-decoration: underline;
-}
-
-/* ==================================================================
-    HYPERREFS AND FOOTNOTES
-================================================================== */
-
-.franklin-content .eqref a { color: green; }
-.franklin-content .bibref a { color: green; }
-
-.franklin-content sup {
-  font-size: 70%;
-  vertical-align: super;
-  line-height: 0;
-}
-
-.franklin-content table.fndef {
-  margin: 0;
-  margin-bottom: 10px;
-}
-
-.franklin-content .fndef tr,
-td {
-  padding: 0;
-  border: 0;
-  text-align: left;
-}
-
-.franklin-content .fndef tr {
-  border-left: 2px solid lightgray;
-}
-
-.franklin-content .fndef td.fndef-backref {
-  vertical-align: top;
-  font-size: 70%;
-  padding-left: 5px;
-}
-
-.franklin-content .fndef td.fndef-content {
-  font-size: 80%;
-  padding-left: 10px;
-  width: 100%;
-}
-
-/* ==================================================================
-    IMAGES in CONTENT
-================================================================== */
-
-.franklin-content img {
-  width: 70%;
-  text-align: center;
-  padding-left: 2%;
-}
-
-.franklin-content .img-small img {
-  width: 50%;
-  text-align: center;
-  padding-left: 20%;
-}
-
-/* ==================================================================
-    KATEX
-================================================================== */
-
-body { 
-  counter-reset: eqnum; 
-  /* margin: 1px; */
-}
-
-.katex { font-size: 1em !important; }
-
-.katex-display .katex {
-  /* Overwrite KaTeX settings. */
-  display: inline-block;
-
-  /* Allow display equations to wrap on small screens. */
-  white-space: normal;
-}
-
-.katex-display::after {
-  counter-increment: eqnum;
-  content: "(" counter(eqnum) ")";
-  position: relative;
-  float: right;
-  padding-right: 5px;
-}
-
-.nonumber .katex-display::after {
-  counter-increment: nothing;
+.sidebar a { position: relative; display: block; line-height: 1.5; color: var(--nav-link); }
+.sidebar a[aria-current]::before {
   content: "";
+  position: absolute;
+  inset-inline-end: -.55rem;
+  top: 50%;
+  transform: translateY(-50%);
+  height: .9em;
+  border-inline-start: 3px solid var(--current-marker);
 }
-
-/* ==================================================================
-    CODE & HIGHLIGHT.JS
-================================================================== */
-
-code {
-  background-color: var(--block-background);
-  padding: 0.1em 0.2em;
-  border-radius: 2px;
-  font-size: var(--small);
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; }
+button { font: inherit; color: var(--link); background: transparent; border: 1px solid var(--rule); cursor: pointer; }
+#theme-button { margin-top: 2rem; font-size: .85rem; }
+#theme-button[aria-pressed="true"] { border-color: var(--link); }
+#menu-button { display: none; }
+.sidebar > .mobile-home { display: none; }
+main { min-width: 0; padding: 0 1rem 0 20px; line-height: 1.45; overflow-wrap: anywhere; }
+h1, h2, h3 { margin: .7em 0 1em; padding: .5em 0 .2em; line-height: 1; }
+h1 { font-size: 1.65rem; }
+.franklin-content > :is(h1, h2, h3) { color: var(--heading); font-weight: 400; line-height: 1.2; }
+main h2, main h3 { margin: 2.15rem 0 .7rem; padding: 0; }
+main h2 { font-size: 1.25rem; }
+main h3 { font-size: 1.05rem; }
+h1 a, h2 a, h3 a { color: inherit; }
+p { margin: 0 0 .8em; }
+ul { list-style-type: square; margin: .2em 0 .8em; }
+ul > li::marker { color: var(--heading); font-size: .82em; }
+li p { margin: 0 0 .3em; }
+.current-interests li strong:first-child { background-color: var(--topic-highlight); padding-inline: .16em; }
+.profile {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  padding: 1em 0 2px 8px;
+  line-height: 1.3;
 }
-
-/* .franklin-content code { */
-
-/* background-color: rgba(27,31,35,0.05); */
-
-/* padding: 0.1em 0.2em; */
-
-/* border-radius: 2px; */
-
-/* font-size: 90%; } */
-
-.hljs {
-  font-size: var(--small);
-  line-height: 1.35em;
-  border-radius: 10px;
+.profile > img { width: 194px; height: 247px; object-fit: cover; object-position: center; }
+.position-description {
+  display: grid;
+  align-self: stretch;
+  align-content: center;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: var(--page);
 }
-
-.hljs-meta { font-weight: bold;}
-
-.hljs-meta.shell_ {color: crimson;}
-.hljs-meta.prompt_ {color: rgb(25, 179, 51);}
-
-.code-output {
-  background: var(--output-background);
-  border: 1px dashed #dbdbdb;
+.position-description > :is(h1, p) { width: fit-content; max-width: 100%; }
+.profile-note { position: absolute; inset: 0; z-index: -1; }
+.profile-note:focus-visible { outline-offset: -2px; }
+.profile-note::before {
+  content: "";
+  display: block;
+  height: 100%;
+  background: url("/assets/pictures/egorov-background.webp") left top / 100% 100% no-repeat;
+  mask-image: linear-gradient(to right, rgb(0 0 0 / .16) 35%, rgb(0 0 0 / .45));
 }
-
-/* ==================================================================
-    BOXES
-================================================================== */
-
-.franklin-content .colbox-blue {
-  background-color: #eef3f5;
-  padding-top: 5px;
-  padding-right: 10px;
-  padding-left: 10px;
-  padding-bottom: 5px;
-  margin-left: 5px;
-  margin-top: 5px;
-  margin-bottom: 5px;
-  border-radius: 0 10px 10px 0;
-  border-left: 5px solid #4c9cf1;
+.dark .profile-note { mix-blend-mode: screen; }
+.dark .profile-note::before { filter: invert(1); }
+.profile h1 { font-size: 1em; line-height: inherit; margin: 0; padding: 0; }
+.profile p { margin: 0 0 1.3em; }
+.profile p:last-child { margin-bottom: 0; }
+img, iframe { max-width: 100%; }
+.publications .franklin-toc ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.publications h2 {
+  margin-bottom: .2rem;
+  padding: .5rem .75rem;
+  border-inline-start: 3px solid var(--heading);
+  background-color: var(--section-strip);
+  scroll-margin-block-start: 1rem;
+}
+.paper { padding: .65rem 0; border-bottom: 1px solid var(--rule); line-height: 1.3; }
+.paper p { margin: .1rem 0; }
+.paper-title { font-size: 1.06rem; font-weight: 400; }
+.course-title { font-weight: bold; }
+.paper-venue-name, .student-feedback { font-style: italic; }
+.paper button { margin: .2rem .2rem .2rem 0; padding: .06rem .4rem; font-size: .87rem; }
+.paper-code, pre { background: var(--rail); padding: .65rem; overflow-x: auto; }
+.footnote-line { display: none; }
+.footnote-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin: 1.25rem 0; }
+.footnote-links a { display: flex; }
+.dark .footnote-links img { filter: invert(1); mix-blend-mode: screen; }
+.page-foot { border-top: 1px solid var(--rule); margin-top: 2.2rem; padding-top: .65rem; color: var(--muted); font-size: .8rem; }
+/* Desktop dimensions follow the reference's jemdoc table layout. */
+@media screen and (min-width: 681px) {
+  body {
+    width: 1100px;
+    max-width: 100%;
+    margin: 8px auto;
+    padding: 16px 0 8px;
+  }
+  .layout {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 2px;
+    margin: 0;
+  }
+  .sidebar, main { display: table-cell; vertical-align: top; }
+  .sidebar { width: 7.5rem; white-space: nowrap; }
+  .sidebar a { margin-left: .5em; }
+}
+@media (max-width: 900px) {
+  .profile-note::before {
+    background-image: url("/assets/pictures/egorov-theorem.webp");
+    background-size: cover;
+  }
+}
+.paper-links, .citation { font-size: .92rem; }
+.paper-links a { margin-right: .55rem; }
+.citation summary { width: fit-content; color: var(--link); cursor: pointer; }
+.citation pre { white-space: pre-wrap; font-size: .85rem; }
+@media (max-width: 680px) {
+  .layout { display: block; margin: 0; }
+  .sidebar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: .35rem 1rem;
+    text-align: left;
+    border: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .sidebar > .mobile-home {
+    display: inline-flex;
+    align-items: center;
+    justify-self: start;
+    min-height: 44px;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .sidebar a[aria-current]::before { inset-inline: -.55rem auto; }
+  .interactive #menu-button {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    min-height: 44px;
+    padding-inline: .8rem;
+    border-radius: .25rem;
+  }
+  #menu-button::after {
+    content: "";
+    width: .4em;
+    height: .4em;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-.1em) rotate(45deg);
+  }
+  #menu-button[aria-expanded="true"]::after { transform: translateY(.1em) rotate(225deg); }
+  .interactive #menu-button[aria-expanded="false"] + nav { display: none; }
+  #site-nav {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .6rem 1.5rem;
+    padding: .65rem 0;
+  }
+  .nav-group:first-child { grid-row: span 2; }
+  .nav-group h2 { margin: 0; padding: .35rem 0; }
+  .nav-group a, .courses li a, .paper-links a, .publications .franklin-toc a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .nav-group a { display: flex; }
+  #theme-button { grid-column: 1 / -1; justify-self: start; min-height: 44px; margin: 0; padding-inline: .75rem; }
+  main { padding: 1rem; }
+  main ul, main ol { padding-inline-start: 1.35rem; }
+  .profile { display: flex; flex-direction: column; align-items: stretch; gap: .8rem; padding: 0; }
+  .profile > img { width: 7rem; height: auto; }
+  .profile h1 { font-size: 1.25rem; }
+  .profile p { line-height: 1.45; margin-bottom: .85rem; }
+  .footnote-links { gap: .3rem; }
+  .footnote-links a { width: 44px; height: 44px; align-items: center; justify-content: center; }
+  .publications .franklin-toc ol { gap: 0 1rem; }
+  .paper-links { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .paper-links a { min-width: 44px; margin: 0; }
+  .citation summary { min-width: 44px; min-height: 44px; padding-block: .65rem; }
+  .citation .copy-btn { min-height: 44px; padding-inline: .8rem; }
 }

@@ -1,111 +1,105 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-   <link rel="stylesheet" href="/libs/katex/katex.min.css">
-     
+  
    <link rel="stylesheet" href="/libs/highlight/styles/github.min.css">
-   
+ 
   <link rel="stylesheet" href="/css/franklin.css">
-  <link rel="icon" href="/assets/dtu-logo.jpeg" type="image/x-icon">
-   <title>Licio Romao</title>  
-  <nav>
-    <div class="nav-name">
-      <span class="full-content">
-	          <img src="/assets/dtu-logo.jpeg" alt="DTU logo" class="logo">
-            Licio Romao - Assistant Professor<br>
-            Technical University of Denmark (DTU)
-      </span>
-      <span class="short-content">
-	          <img src="/assets/dtu-logo.jpeg" alt="DTU logo" class="logo">
-            Licio Romao<br>
-            Assistant Professor
-      </span>
-	  </div>
-    <div class="nav-links">
-       <a href="/">Home</a>
-       <a href="/pages/publications">Publications</a>
-       <a href="/pages/teaching">Teaching</a>
-       <a href="/pages/contact">Contact</a>
-       <!-- <button id="theme-toogle" onclick="toggleTheme()" class="theme-button"></button> -->
-       <img id="theme-toggle" src="/assets/light-theme.png" alt="Toogle Theme" onclick="toggleTheme()" style="cursor: pointer;">
-	  </div>
-
-    <div class="hamburger-menu" onclick="toggleNav()">&#9776;</div>
-    <script src="/assets/js/hamburger_menu.js"></script>
-    <!-- Add more links here -->
-  <script src="/assets/js/hamburger_menu.js"></script>
-  </nav>
-  <script src="/assets/js/theme_buttom.js"></script> 
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'/%3E">
+  <title>Licio Romao</title>
+  <script defer src="/assets/js/site.js"></script>
 </head>
 <body>
-
-<!-- Content appended here -->
-<script src="/assets/js/button_func.js"></script>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="mobile-home" href="/">Licio Romao</a>
+      <button id="menu-button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <div class="nav-group">
+          <h2>About</h2>
+          <a href="/" aria-current="page">Home</a>
+          <a href="/pages/biography/">Biography</a>
+          <a href="/pages/awards/">Awards</a>
+          <a href="/pages/contact/">Contact</a>
+        </div>
+        <div class="nav-group">
+          <h2>Research</h2>
+          <a href="/pages/publications/">Publications</a>
+          <a href="/pages/funding/">Funding</a>
+        </div>
+        <div class="nav-group">
+          <h2>Teaching</h2>
+          <a href="/pages/teaching/">Courses</a>
+        </div>
+        <button id="theme-button" aria-pressed="false">Dark mode</button>
+      </nav>
+    </aside>
+    <main id="content">
 <div class="franklin-content">
-<h2 id="welcome"><a href="#welcome" class="header-anchor">Welcome&#33;</a></h2>
 
-<div style="display:">
-    <img src="./assets/pictures/profile-photo.jpg" style="width: 200px; margin-right: 20px; float: left; border-radius: 40px;">
-</div>
+<header class="profile">
+  <img src="/assets/pictures/IMG_5387.JPG" alt="Licio Romao" width="194" height="247">
+  <div class="position-description">
+    <a class="profile-note" href="/assets/pictures/egorov-theorem.webp" aria-label="View the handwritten proof of Egorov’s theorem at full resolution"></a>
+    <h1>Licio Romao</h1>
+    <p>Assistant Professor</p>
+    <p><a href="https://wind.dtu.dk">Department of Wind and Energy Systems</a><br>
+    <a href="https://www.dtu.dk/english">Technical University of Denmark</a></p>
+    <p>Elektrovej, Building 325, Room 116<br>
+    <a href="mailto:licio.romao@gmail.com">licio.romao@gmail.com</a> ·
+    <a href="mailto:licio@dtu.dk">licio@dtu.dk</a><br>
+    <a href="/assets/CV.pdf">Curriculum vitae</a></p>
+  </div>
+</header>
 
-<div class="justify-text"><p>I am an Assistant Professor at the Technical University of Denmark &#40;DTU&#41;, where I am affiliated with the <a href="https://wind.dtu.dk">Department of Wind and Energy Systems</a>. I am a member of the <a href="https://www.jalalkazempour.com/ema">Energy and Markets Analytics section &#40;EMA&#41;</a>.</p>
-<p>Driven by the ongoing energy transition and the challenges emerging from the widespread integration of renewable energy sources, my research vision is to establish rigorous mathematical foundations and devise novel algorithmic solutions for enhancing the maintenance, planning, and coordination of both the power grid and electricity markets.</p>
-<p>My research will delve into advancing and leveraging key areas, including game theory, formal verification, convex and functional analysis, measure theory, stochastic differential equations, optimisation, and feedback control theory. These areas are essential to address the complex challenges associated with coordination, operation, and analysis of modern power systems.</p>
-<p>In fact, the high penetration of renewables, despite being a central driver of the ongoing energy transition, demands a fundamental shift in how we plan and operate modern power systems. <em>Amongst many challenges in this transition, one of the most critical and unsolved problems is how to effectively manage a power system with 100 \(\%\) of renewable energy penetration.</em></p>
-<div class="prospective-students"><strong>Prospective students</strong>:  If you have excellent mathematical and/or coding skills with a background in either control, optimisation, formal methods, or power systems, please feel free to reach out by email. Please send an email with your CV, a brief overview of your research interests and experiences, and a few paragraphs on why you would like to joining us.</div>
-<h1 id="brief_bio"><a href="#brief_bio" class="header-anchor">Brief Bio</a></h1>
-<p>Before joining DTU in October 2024, I was a postdoc at the <a href="https://sisl.stanford.edu/">Stanford Intelligent Systems Laboratory &#40;SISL&#41;</a>, where I worked with <a href="https://mykel.kochenderfer.com/">Prof. Mykel Kochenderfer</a>. I have also held a postdoctoral position at the <a href="https://oxcav.web.ox.ac.uk">Oxford Control and Verification Group &#40;OXCAV&#41;</a>, where I worked with <a href="https://www.cs.ox.ac.uk/people/alessandro.abate/home.html">Prof. Alessandro Abate</a>. I obtained my PhD from the <a href="https://eng.ox.ac.uk/">Department of Engineering Science</a>, University of Oxford, under the supervision of <a href="https://kostasmargellos.github.io/">Prof. Kostas Margellos</a> and <a href="https://sysos.eng.ox.ac.uk/wiki/index.php/User:Antonis">Prof. Antonis Papachristodoulou</a>. </p>
-<p>I obtained my MSc in Electrical Engineering from the University of Campinas &#40;UNICAMP&#41;, Brazil, in 2017, under the supervision of <a href="https://www.fee.unicamp.br/profs/peres/">Prof. Pedro Luis Dias Peres</a>, and BSc in Electrical Engineering from the Federal University of Campina Grande &#40;UFCG&#41;, Brazil, in 2014.</p></div>
-<h2 id="technical_background"><a href="#technical_background" class="header-anchor">Technical background</a></h2>
-<div class="justify-text"><p>To support the theoretical advancements, test ideas, and algorithm implementation, we use either <a href="https://julialang.org/">Julia</a>, <a href="https://www.python.org">Python</a>, or <a href="https://matlab.mathworks.com">Matlab</a>.  </p>
-<p>Below we list some technical tools to be explored in our research:</p></div>
-<ul>
-<li><p><strong>Dynamic programming</strong>  </p>
+<h2 id="research_interests"><a href="#research_interests" class="header-anchor">Research interests</a></h2>
+<p>I work at the intersection of control, optimisation and formal methods, with power systems as my main application. I study how to combine finite data with knowledge of a system’s dynamics to design and verify feedback policies. My central question is how much operating flexibility a policy can retain while meeting a prescribed bound on the probability of violating a safety requirement.</p>
+<h3 id="foundations_of_data-driven_control"><a href="#foundations_of_data-driven_control" class="header-anchor">Foundations of data-driven control</a></h3>
+<p>I use dynamical systems and Markov decision processes to model closed-loop behaviour, optimisation to design feedback policies, and statistics to assess their performance from observed trajectories. The policy shapes which states the system visits, and successive states can be strongly dependent even when the disturbances are independent. My work on the scenario approach to optimisation gives distribution-free bounds on the probability that a solution optimised over sampled constraints will violate a new, independently drawn constraint. Building on these results, I aim to characterise when finite data can certify that a feedback controller keeps the risk of unsafe behaviour below a specified level, and when such a guarantee is impossible.</p>
+<h3 id="applications_in_power_systems"><a href="#applications_in_power_systems" class="header-anchor">Applications in power systems</a></h3>
+<p>Wind and solar power are changing how electricity is supplied, while the electrification of heating and transport is changing when and where it is needed. After a disturbance, measured frequency and voltage trajectories reflect both the disturbance itself and the actions of the controllers operating at the time. I study how to combine the available data on these trajectories with models of grid dynamics to assess how alternative inverter controls would affect frequency and voltage excursions. On the market side, I study how operators should procure reserves under uncertainty and what incentives providers have to report the flexibility they can deliver.</p>
+<h2 id="current_interests"><a href="#current_interests" class="header-anchor">Current interests</a></h2>
+<p>I study how engineers can use measurements and knowledge of a system’s dynamics to decide how much safety margin a control decision needs. My current interests include:</p>
+<div class="current-interests"><ul>
+<li><p><strong>Risk guarantees from finite data.</strong> I study how the scenario approach to optimisation and its connections with conformal prediction can help quantify the risk of violating a constraint.</p>
 </li>
-<li><p><strong>Abstraction of dynamical systems</strong></p>
+<li><p><strong>Safety under feedback.</strong> A controller’s actions influence what it observes next. I study when measurements collected in this way can support a guarantee about the system’s future behaviour.</p>
 </li>
-<li><p><strong>Markov Decision Processes &#40;MDPs&#41; and Partially Observable Markov Decision Processes &#40;POMDPs&#41;</strong></p>
+<li><p><strong>Decisions in power systems.</strong> I study how uncertainty in generation and demand affects operating decisions, including how much reserve a grid operator needs to keep supply and demand in balance.</p>
 </li>
-<li><p><strong>Measure theory, and Stochastic Differential Equations &#40;SDE&#41;</strong></p>
+<li><p><strong>Robust state estimation.</strong> I study when the AC network state can be estimated reliably from corrupted measurements. I investigate how to bound false-alarm probabilities as measurement noise distributions change and how to detect cyberattacks on inverter controls by comparing measured trajectories with predictions from incomplete dynamic models.</p>
 </li>
-<li><p><strong>Stochastic optimization</strong></p>
-</li>
-<li><p><strong>Feedback control systems</strong></p>
-</li>
-</ul>
+</ul></div>
 
 <hr class="footnote-line">
 <div class="footnote-links">
-    <a href="https://github.com/licioromao" target="_blank" style="margin-right: 5px;">
+    <a href="https://github.com/licioromao" target="_blank">
     <img src="/assets/GitHub.png" alt="GitHub" style="width: 30px; height: 30px; display: inline-block;">
-</a> <a href="https://scholar.google.com/citations?user=AWJbL5kAAAAJ&hl=en" target="_blank" style="margin-right: 5px;">
+</a> <a href="https://scholar.google.com/citations?user=AWJbL5kAAAAJ&hl=en" target="_blank">
     <img src="/assets/GoogleScholar.png" alt="GoogleScholar" style="width: 30px; height: 30px; display: inline-block;">
-</a> <a href="mailto:licro@dtu.dk" target="_blank" style="margin-right: 5px;">
+</a> <a href="mailto:licio@dtu.dk" target="_blank">
     <img src="/assets/Email.png" alt="Email" style="width: 30px; height: 30px; display: inline-block;">
-</a> <a href="https://www.linkedin.com/in/licio-romao-58a9648b/" target="_blank" style="margin-right: 5px;">
+</a> <a href="https://www.linkedin.com/in/licio-romao-58a9648b/" target="_blank">
     <img src="/assets/LinkedIn.png" alt="LinkedIn" style="width: 30px; height: 30px; display: inline-block;">
-</a> <a href="https://orcid.org/0000-0002-5716-6162" target="_blank" style="margin-right: 5px;">
+</a> <a href="https://orcid.org/0000-0002-5716-6162" target="_blank">
     <img src="/assets/OrcId.png" alt="OrcId" style="width: 30px; height: 30px; display: inline-block;">
 </a>
 </div>
     
 <div class="page-foot">
-    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Licio Romao. Last modified: October 18, 2024.
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Licio Romao. Last modified: December 06, 2026.
     Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
 </div>
 </div><!-- CONTENT ENDS HERE -->
-    
-        <script src="/libs/katex/katex.min.js"></script>
-<script src="/libs/katex/contrib/auto-render.min.js"></script>
-<script>renderMathInElement(document.body)</script>
-
     
     
         <script src="/libs/highlight/highlight.min.js"></script>
 <script>hljs.highlightAll();hljs.configure({tabReplace: '    '});</script>
 
     
+    </main>
+  </div>
   </body>
 </html>

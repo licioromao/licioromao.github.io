@@ -1,0 +1,424 @@
+~~~
+    <article class="paper">
+      <p class="paper-title">Risk-Averse Certification of Bayesian Neural Networks</p>
+      <p class="paper-authors">Xiyue Zhang, Zifan Wang, Yulong Gao, Licio Romao, Alessandro Abate, Marta Kwiatkowska</p>
+      <p><em>Dependable Software Engineering: Theories, Tools, and Applications (SETTA 2025)</em>, 2026. </p>
+      <div class="paper-links"><a href="https://doi.org/10.1007/978-981-95-7826-9_16">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;ZWGRAK26,
+ pages         = &#123;299--317&#125;,
+ doi           = &#123;10.1007/978-981-95-7826-9_16&#125;,
+ booktitle     = &#123;Dependable Software Engineering: Theories, Tools, and Applications (SETTA 2025)&#125;,
+ author        = &#123;Zhang, Xiyue and Wang, Zifan and Gao, Yulong and Romao, Licio and Abate, Alessandro and Kwiatkowska, Marta&#125;,
+ year          = &#123;2026&#125;,
+ volume        = &#123;16458&#125;,
+ title         = &#123;Risk-Averse Certification of Bayesian Neural Networks&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Truthful Production Uncertainty in Electricity Markets: A Two-Stage Mechanism</p>
+      <p class="paper-authors">Shobhit Singhal, Lesia Mitridati, Licio Romao</p>
+      <p><em>65th IEEE Conference on Decision and Control (CDC)</em>, 2026. Accepted for presentation.</p>
+      <div class="paper-links"><a href="https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html">Publication record</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;SMR26,
+ booktitle     = &#123;65th IEEE Conference on Decision and Control (CDC)&#125;,
+ author        = &#123;Singhal, Shobhit and Mitridati, Lesia and Romao, Licio&#125;,
+ note          = &#123;Accepted for presentation&#125;,
+ year          = &#123;2026&#125;,
+ url           = &#123;https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html&#125;,
+ title         = &#123;Truthful Production Uncertainty in Electricity Markets: A Two-Stage Mechanism&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Bridging Conformal Prediction and Scenario Optimization</p>
+      <p class="paper-authors">Niall O'Sullivan, Licio Romao, Kostas Margellos</p>
+      <p><em>2025 IEEE 64th Conference on Decision and Control (CDC)</em>, 2025. </p>
+      <div class="paper-links"><a href="https://doi.org/10.1109/CDC57313.2025.11312620">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;ORM25,
+ pages         = &#123;6114--6121&#125;,
+ doi           = &#123;10.1109/CDC57313.2025.11312620&#125;,
+ booktitle     = &#123;2025 IEEE 64th Conference on Decision and Control (CDC)&#125;,
+ author        = &#123;O'Sullivan, Niall and Romao, Licio and Margellos, Kostas&#125;,
+ year          = &#123;2025&#125;,
+ title         = &#123;Bridging Conformal Prediction and Scenario Optimization&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">A Stability-Based Abstraction Framework for Reach-Avoid Control of Stochastic Dynamical Systems with Unknown Noise Distributions</p>
+      <p class="paper-authors">Thom Badings, Licio Romao, Alessandro Abate, Nils Jansen</p>
+      <p><em>2024 European Control Conference (ECC)</em>, 2024. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/BRAJ24.pdf">PDF</a> <a href="https://doi.org/10.23919/ecc64448.2024.10590865">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;BRAJ24,
+ groups        = &#123;My papers&#125;,
+ pages         = &#123;564--570&#125;,
+ publisher     = &#123;IEEE&#125;,
+ doi           = &#123;10.23919/ecc64448.2024.10590865&#125;,
+ booktitle     = &#123;2024 European Control Conference (ECC)&#125;,
+ author        = &#123;Badings, Thom and Romao, Licio and Abate, Alessandro and Jansen, Nils&#125;,
+ year          = &#123;2024&#125;,
+ month         = &#123;June&#125;,
+ title         = &#123;A Stability-Based Abstraction Framework for Reach-Avoid Control of Stochastic Dynamical Systems with Unknown Noise Distributions&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Bounded Robustness in Reinforcement Learning via Lexicographic Objectives</p>
+      <p class="paper-authors">Daniel Jarne Ornia, Licio Romao, Lewis Hammond, Manuel Mazo Jr., Alessandro Abate</p>
+      <p><em>6th Annual Learning for Dynamics and Control Conference (L4DC)</em>, 2024. Oral presentation. Top 6 percent.</p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/ORHMA24.pdf">PDF</a> <a href="https://proceedings.mlr.press/v242/jarne-ornia24a.html">Publication record</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;ORHMA24,
+ groups        = &#123;My papers&#125;,
+ pages         = &#123;954--967&#125;,
+ booktitle     = &#123;6th Annual Learning for Dynamics and Control Conference (L4DC)&#125;,
+ author        = &#123;Jarne Ornia, Daniel and Romao, Licio and Hammond, Lewis and Mazo, Jr., Manuel and Abate, Alessandro&#125;,
+ year          = &#123;2024&#125;,
+ url           = &#123;https://proceedings.mlr.press/v242/jarne-ornia24a.html&#125;,
+ volume        = &#123;242&#125;,
+ title         = &#123;Bounded Robustness in Reinforcement Learning via Lexicographic Objectives&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Abstracting Linear Stochastic Systems via Knowledge Filtering</p>
+      <p class="paper-authors">Maico Hendrikus Wilhelmus Engelaar, Licio Romao, Yulong Gao, Mircea Lazar, Alessandro Abate, Sofie Haesaert</p>
+      <p><em>62nd IEEE Conference on Decision and Control (CDC)</em>, 2023. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/ERGLAH23.pdf">PDF</a> <a href="https://doi.org/10.1109/cdc49753.2023.10383450">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;ERGLAH23,
+ groups        = &#123;My papers, DTU-app, Research-bakground&#125;,
+ pages         = &#123;3049--3054&#125;,
+ doi           = &#123;10.1109/cdc49753.2023.10383450&#125;,
+ booktitle     = &#123;62nd IEEE Conference on Decision and Control (CDC)&#125;,
+ author        = &#123;Engelaar, Maico Hendrikus Wilhelmus and Romao, Licio and Gao, Yulong and Lazar, Mircea and Abate, Alessandro and Haesaert, Sofie&#125;,
+ year          = &#123;2023&#125;,
+ title         = &#123;Abstracting Linear Stochastic Systems via Knowledge Filtering&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Correct-by-Construction Control for Stochastic and Uncertain Dynamical Models via Formal Abstractions</p>
+      <p class="paper-authors">Thom Badings, Nils Jansen, Licio Romao, Alessandro Abate</p>
+      <p><em>Fifth International Workshop on Formal Methods for Autonomous Systems (FMAS)</em>, 2023. </p>
+      <div class="paper-links"><a href="https://doi.org/10.4204/EPTCS.395.10">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;BJRA23,
+ pages         = &#123;144--152&#125;,
+ doi           = &#123;10.4204/EPTCS.395.10&#125;,
+ booktitle     = &#123;Fifth International Workshop on Formal Methods for Autonomous Systems (FMAS)&#125;,
+ author        = &#123;Badings, Thom and Jansen, Nils and Romao, Licio and Abate, Alessandro&#125;,
+ year          = &#123;2023&#125;,
+ volume        = &#123;395&#125;,
+ title         = &#123;Correct-by-Construction Control for Stochastic and Uncertain Dynamical Models via Formal Abstractions&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Data-driven Abstractions via Adaptive Refinements and a Kantorovich Metric</p>
+      <p class="paper-authors">Adrien Banse, Licio Romao, Alessandro Abate, Raphaël M. Jungers</p>
+      <p><em>62nd IEEE Conference on Decision and Control (CDC)</em>, 2023. 2024 IEEE CSS Hybrid Systems TC Outstanding Student Paper Prize to Adrien Banse.</p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/BRAJ23b.pdf">PDF</a> <a href="/assets/bibfiles/individual-pdf/BRAJ23b-ext.pdf">Extended version</a> <a href="https://doi.org/10.1109/cdc49753.2023.10383513">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;BRAJ23b,
+ groups        = &#123;My papers, DTU-app, Research-bakground&#125;,
+ pages         = &#123;6038--6043&#125;,
+ publisher     = &#123;IEEE&#125;,
+ doi           = &#123;10.1109/cdc49753.2023.10383513&#125;,
+ booktitle     = &#123;62nd IEEE Conference on Decision and Control (CDC)&#125;,
+ author        = &#123;Banse, Adrien and Romao, Licio and Abate, Alessandro and Jungers, Raphaël M.&#125;,
+ year          = &#123;2023&#125;,
+ title         = &#123;Data-driven Abstractions via Adaptive Refinements and a Kantorovich Metric&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Data-driven memory-dependent abstractions of dynamical systems</p>
+      <p class="paper-authors">Adrien Banse, Licio Romao, Alessandro Abate, Raphaël M. Jungers</p>
+      <p><em>5th Annual Learning for Dynamics and Control Conference (L4DC)</em>, 2023. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/BRAJ23c.pdf">PDF</a> <a href="https://proceedings.mlr.press/v211/banse23a.html">Publication record</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;BRAJ23c,
+ groups        = &#123;My papers, DTU-app, Research-bakground&#125;,
+ pages         = &#123;891--902&#125;,
+ booktitle     = &#123;5th Annual Learning for Dynamics and Control Conference (L4DC)&#125;,
+ author        = &#123;Banse, Adrien and Romao, Licio and Abate, Alessandro and Jungers, Raphaël M.&#125;,
+ title         = &#123;Data-driven memory-dependent abstractions of dynamical systems&#125;,
+ keywords      = &#123;Systems and Control (eess.SY), FOS: Electrical engineering, electronic engineering, information engineering, FOS: Electrical engineering, electronic engineering, information engineering&#125;,
+ eprint        = &#123;2212.01926&#125;,
+ year          = &#123;2023&#125;,
+ url           = &#123;https://proceedings.mlr.press/v211/banse23a.html&#125;,
+ volume        = &#123;211&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Distributionally Robust Optimal and Safe Control of Stochastic Systems via Kernel Conditional Mean Embedding</p>
+      <p class="paper-authors">Licio Romao, Ashish R. Hota, Alessandro Abate</p>
+      <p><em>62nd IEEE Conference on Decision and Control (CDC)</em>, 2023. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RHA23.pdf">PDF</a> <a href="/assets/bibfiles/individual-pdf/RHA23-ext.pdf">Extended version</a> <a href="https://doi.org/10.1109/cdc49753.2023.10383997">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;RHA23,
+ groups        = &#123;My papers, final-bib&#125;,
+ pages         = &#123;2016--2021&#125;,
+ doi           = &#123;10.1109/cdc49753.2023.10383997&#125;,
+ booktitle     = &#123;62nd IEEE Conference on Decision and Control (CDC)&#125;,
+ author        = &#123;Romao, Licio and Hota, Ashish R. and Abate, Alessandro&#125;,
+ year          = &#123;2023&#125;,
+ title         = &#123;Distributionally Robust Optimal and Safe Control of Stochastic Systems via Kernel Conditional Mean Embedding&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Formal Controller Synthesis for Markov Jump Linear Systems with Uncertain Dynamics</p>
+      <p class="paper-authors">Luke Rickard, Thom Badings, Licio Romao, Alessandro Abate</p>
+      <p><em>International Conference on Quantitative Evaluation of Systems</em>, 2023. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RBRA23.pdf">PDF</a> <a href="https://doi.org/10.1007/978-3-031-43835-6_2">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;RBRA23,
+ groups        = &#123;My papers, DTU-app, Research-bakground&#125;,
+ pages         = &#123;10--29&#125;,
+ doi           = &#123;10.1007/978-3-031-43835-6_2&#125;,
+ keywords      = &#123;Systems and Control (eess.SY), Artificial Intelligence (cs.AI), Robotics (cs.RO), FOS: Electrical engineering, electronic engineering, information engineering, FOS: Electrical engineering, electronic engineering, information engineering, FOS: Computer and information sciences, FOS: Computer and information sciences&#125;,
+ booktitle     = &#123;International Conference on Quantitative Evaluation of Systems&#125;,
+ author        = &#123;Rickard, Luke and Badings, Thom and Romao, Licio and Abate, Alessandro&#125;,
+ eprint        = &#123;2212.00679&#125;,
+ year          = &#123;2023&#125;,
+ title         = &#123;Formal Controller Synthesis for Markov Jump Linear Systems with Uncertain Dynamics&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Inner Approximations of Stochastic Programs for Data-Driven Stochastic Barrier Function Design</p>
+      <p class="paper-authors">Frederik Baymler Mathiesen, Licio Romao, Simeon C. Calvert, Alessandro Abate, Luca Laurenti</p>
+      <p><em>62nd IEEE Conference on Decision and Control (CDC)</em>, 2023. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/MRCAL23.pdf">PDF</a> <a href="https://doi.org/10.1109/cdc49753.2023.10383306">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;MRCAL23,
+ groups        = &#123;My papers, DTU-app, Research-bakground&#125;,
+ pages         = &#123;3073--3080&#125;,
+ doi           = &#123;10.1109/cdc49753.2023.10383306&#125;,
+ booktitle     = &#123;62nd IEEE Conference on Decision and Control (CDC)&#125;,
+ author        = &#123;Mathiesen, Frederik Baymler and Romao, Licio and Calvert, Simeon C. and Abate, Alessandro and Laurenti, Luca&#125;,
+ year          = &#123;2023&#125;,
+ title         = &#123;Inner Approximations of Stochastic Programs for Data-Driven Stochastic Barrier Function Design&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Probabilities Are Not Enough: Formal Controller Synthesis for Stochastic Dynamical Models with Epistemic Uncertainty</p>
+      <p class="paper-authors">Thom Badings, Licio Romao, Alessandro Abate, Nils Jansen</p>
+      <p><em>AAAI Conference on Artificial Intelligence</em>, 2023. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/BRAJ23.pdf">PDF</a> <a href="https://doi.org/10.1609/aaai.v37i12.26718">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;BRAJ23,
+ groups        = &#123;My papers, DTU-app, Research-bakground&#125;,
+ pages         = &#123;14701--14710&#125;,
+ doi           = &#123;10.1609/aaai.v37i12.26718&#125;,
+ booktitle     = &#123;AAAI Conference on Artificial Intelligence&#125;,
+ author        = &#123;Badings, Thom and Romao, Licio and Abate, Alessandro and Jansen, Nils&#125;,
+ year          = &#123;2023&#125;,
+ title         = &#123;Probabilities Are Not Enough: Formal Controller Synthesis for Stochastic Dynamical Models with Epistemic Uncertainty&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Tight sampling and discarding bounds for scenario programs with an arbitrary number of removed samples</p>
+      <p class="paper-authors">Licio Romao, Kostas Margellos, Antonis Papachristodoulou</p>
+      <p><em>3rd Conference on Learning for Dynamics and Control (L4DC)</em>, 2021. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RMP21.pdf">PDF</a> <a href="https://proceedings.mlr.press/v144/romao21a.html">Publication record</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;RMP21,
+ groups        = &#123;My papers, DTU-app, Research-bakground&#125;,
+ pages         = &#123;312--323&#125;,
+ booktitle     = &#123;3rd Conference on Learning for Dynamics and Control (L4DC)&#125;,
+ author        = &#123;Romao, Licio and Margellos, Kostas and Papachristodoulou, Antonis&#125;,
+ year          = &#123;2021&#125;,
+ url           = &#123;https://proceedings.mlr.press/v144/romao21a.html&#125;,
+ volume        = &#123;144&#125;,
+ title         = &#123;Tight sampling and discarding bounds for scenario programs with an arbitrary number of removed samples&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Tight generalization guarantees for the sampling and discarding approach to scenario optimization</p>
+      <p class="paper-authors">Licio Romao, Kostas Margellos, A. Papachristodoulou</p>
+      <p><em>59th Conference on Decision and Control</em>, 2020. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RMP20.pdf">PDF</a> <a href="https://doi.org/10.1109/CDC42340.2020.9304035">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;RMP20,
+ groups        = &#123;My papers, DTU-app, Research-bakground&#125;,
+ pages         = &#123;2228--2233&#125;,
+ doi           = &#123;10.1109/CDC42340.2020.9304035&#125;,
+ booktitle     = &#123;59th Conference on Decision and Control&#125;,
+ author        = &#123;Romao, Licio and Margellos, Kostas and Papachristodoulou, A.&#125;,
+ year          = &#123;2020&#125;,
+ title         = &#123;Tight generalization guarantees for the sampling and discarding approach to scenario optimization&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Convergence rate analysis of a subgradient averaging algorithm for distributed optimisation with different constraint sets</p>
+      <p class="paper-authors">Licio Romao, Kostas Margellos, Giuseppe Notarstefano, Antonis Papachristodoulou</p>
+      <p><em>58th Conference on Decision and Control (CDC)</em>, 2019. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RMNP19.pdf">PDF</a> <a href="https://doi.org/10.1109/cdc40024.2019.9029252">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;RMNP19,
+ groups        = &#123;My papers, DTU-app, Distributed-control, Research-bakground&#125;,
+ pages         = &#123;7448--7453&#125;,
+ booktitle     = &#123;58th Conference on Decision and Control (CDC)&#125;,
+ author        = &#123;Romao, Licio and Margellos, Kostas and Notarstefano, Giuseppe and Papachristodoulou, Antonis&#125;,
+ month         = &#123;dec&#125;,
+ title         = &#123;Convergence rate analysis of a subgradient averaging algorithm for distributed optimisation with different constraint sets&#125;,
+ publisher     = &#123;&#123;IEEE&#125;&#125;,
+ doi           = &#123;10.1109/cdc40024.2019.9029252&#125;,
+ venue         = &#123;IEEE Conference on Decision and Control&#125;,
+ year          = &#123;2019&#125;,
+ url           = &#123;https://www.semanticscholar.org/paper/bce65d0ff10cf13a14f1b171f820caeaf0143c5e&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">H∞ filter design with low- and middle-frequency specifications for continuous-time linear systems: LMI conditions derived from two different extensions of the KYP lemma</p>
+      <p class="paper-authors">Lício B. R. R. Romão, Maurício C. de Oliveira, Pedro L. D. Peres, Ricardo C. L. F. Oliveira</p>
+      <p><em>2018 Annual American Control Conference (ACC)</em>, 2018. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RdOPO18.pdf">PDF</a> <a href="https://doi.org/10.23919/acc.2018.8431910">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;RdOPO18,
+ groups        = &#123;My papers&#125;,
+ pages         = &#123;4287--4292&#125;,
+ doi           = &#123;10.23919/acc.2018.8431910&#125;,
+ booktitle     = &#123;2018 Annual American Control Conference (ACC)&#125;,
+ author        = &#123;Romão, Lício B. R. R. and de Oliveira, Maurício C. and Peres, Pedro L. D. and Oliveira, Ricardo C. L. F.&#125;,
+ year          = &#123;2018&#125;,
+ title         = &#123;H∞ filter design with low- and middle-frequency specifications for continuous-time linear systems: LMI conditions derived from two different extensions of the KYP lemma&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Non-minimal order low-frequency H∞ filtering for uncertain discrete-time systems</p>
+      <p class="paper-authors">Lício B.R.R. Romão, Luciano Frezzatto, Maurício C. de Oliveira, Ricardo C.L.F. Oliveira, Pedro L.D. Peres</p>
+      <p><em>IFAC-PapersOnLine</em>, 2017. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RFdOOP17.pdf">PDF</a> <a href="https://doi.org/10.1016/j.ifacol.2017.08.1044">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;RFdOOP17,
+ groups        = &#123;My papers&#125;,
+ pages         = &#123;6477--6482&#125;,
+ doi           = &#123;10.1016/j.ifacol.2017.08.1044&#125;,
+ booktitle     = &#123;IFAC-PapersOnLine&#125;,
+ author        = &#123;Romão, Lício B.R.R. and Frezzatto, Luciano and de Oliveira, Maurício C. and Oliveira, Ricardo C.L.F. and Peres, Pedro L.D.&#125;,
+ year          = &#123;2017&#125;,
+ title         = &#123;Non-minimal order low-frequency H∞ filtering for uncertain discrete-time systems&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Projeto de filtros para sistemas a tempo discreto com critério H∞ em faixa de frequências</p>
+      <p class="paper-authors">Lício B. R. R. Romão, Ricardo C. L. F. Oliveira, Pedro L. D. Peres</p>
+      <p><em>Simpósio Brasileiro de Automação Inteligente (SBAI)</em>, 2017. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/ROP17.pdf">PDF</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;ROP17,
+ groups        = &#123;My papers&#125;,
+ booktitle     = &#123;Simpósio Brasileiro de Automação Inteligente (SBAI)&#125;,
+ author        = &#123;Romão, Lício B. R. R. and Oliveira, Ricardo C. L. F. and Peres, Pedro L. D.&#125;,
+ year          = &#123;2017&#125;,
+ title         = &#123;Projeto de filtros para sistemas a tempo discreto com critério H∞ em faixa de frequências&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">H∞ Robust Filter Design for Continuous-Time Linear Systems Using LMIs with a Scalar Parameter</p>
+      <p class="paper-authors">Lício B. R. R. Romão, Pedro L. D. Peres, Ricardo C. L. F. Oliveira</p>
+      <p><em>XXI Congresso Brasileiro de Automática (CBA)</em>, 2016. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RPO16.pdf">PDF</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;RPO16,
+ groups        = &#123;My papers&#125;,
+ booktitle     = &#123;XXI Congresso Brasileiro de Automática (CBA)&#125;,
+ author        = &#123;Romão, Lício B. R. R. and Peres, Pedro L. D. and Oliveira, Ricardo C. L. F.&#125;,
+ year          = &#123;2016&#125;,
+ title         = &#123;H∞ Robust Filter Design for Continuous-Time Linear Systems Using LMIs with a Scalar Parameter&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">State-feedback and filtering problems using the generalized KYP lemma</p>
+      <p class="paper-authors">Lício B. R. R. Romão, Maurício C. de Oliveira, Pedro L. D. Peres, Ricardo C. L. F. Oliveira</p>
+      <p><em>Conference on Computer Aided Control System Design (CACSD)</em>, 2016. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/RdOPO16.pdf">PDF</a> <a href="https://doi.org/10.1109/cacsd.2016.7602552">DOI</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;RdOPO16,
+ groups        = &#123;My papers&#125;,
+ pages         = &#123;1054--1059&#125;,
+ doi           = &#123;10.1109/cacsd.2016.7602552&#125;,
+ booktitle     = &#123;Conference on Computer Aided Control System Design (CACSD)&#125;,
+ author        = &#123;Romão, Lício B. R. R. and de Oliveira, Maurício C. and Peres, Pedro L. D. and Oliveira, Ricardo C. L. F.&#125;,
+ year          = &#123;2016&#125;,
+ title         = &#123;State-feedback and filtering problems using the generalized KYP lemma&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Projeto de filtros robustos H₂ usando LMIs com escalares</p>
+      <p class="paper-authors">Lício B. R. R. Romão, Ricardo C. L. F. Oliveira, Pedro L. D. Peres</p>
+      <p><em>Simpósio Brasileiro de Automação Inteligente (SBAI)</em>, 2015. </p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/ROP15.pdf">PDF</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@inproceedings&#123;ROP15,
+ groups        = &#123;My papers&#125;,
+ booktitle     = &#123;Simpósio Brasileiro de Automação Inteligente (SBAI)&#125;,
+ author        = &#123;Romão, Lício B. R. R. and Oliveira, Ricardo C. L. F. and Peres, Pedro L. D.&#125;,
+ year          = &#123;2015&#125;,
+ title         = &#123;Projeto de filtros robustos H₂ usando LMIs com escalares&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~

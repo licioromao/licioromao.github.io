@@ -1,0 +1,102 @@
+~~~
+    <article class="paper">
+      <p class="paper-title">Safety Certification is Classification</p>
+      <p class="paper-authors">Oliver Schön, Licio Romao, Sadegh Soudjani</p>
+      <p><em>arXiv:2605.06087</em>, 2026. </p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2605.06087">arXiv abstract</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@misc&#123;SRS26,
+ howpublished  = &#123;arXiv:2605.06087&#125;,
+ author        = &#123;Schön, Oliver and Romao, Licio and Soudjani, Sadegh&#125;,
+ year          = &#123;2026&#125;,
+ url           = &#123;https://arxiv.org/abs/2605.06087&#125;,
+ title         = &#123;Safety Certification is Classification&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Scenario Robust Correlated Equilibrium for decentralized control</p>
+      <p class="paper-authors">Rahul Misra, Licio Romao, Manuela L. Bujorianu, Rafał Wisniewski</p>
+      <p><em>Preprint</em>, 2026. </p>
+      
+      <details class="citation"><summary>Bib</summary>
+        <pre>@misc&#123;MRBW26,
+ howpublished  = &#123;Preprint&#125;,
+ author        = &#123;Misra, Rahul and Romao, Licio and Bujorianu, Manuela L. and Wisniewski, Rafał&#125;,
+ year          = &#123;2026&#125;,
+ title         = &#123;Scenario Robust Correlated Equilibrium for decentralized control&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Scenario-Based Conformal Prediction with Exact Conditional Coverage Guarantees</p>
+      <p class="paper-authors">Guillaume O. Berger, Raphaël M. Jungers, Licio Romao</p>
+      <p><em>Preprint</em>, 2026. </p>
+      
+      <details class="citation"><summary>Bib</summary>
+        <pre>@misc&#123;BJR26,
+ howpublished  = &#123;Preprint&#125;,
+ author        = &#123;Berger, Guillaume O. and Jungers, Raphaël M. and Romao, Licio&#125;,
+ year          = &#123;2026&#125;,
+ title         = &#123;Scenario-Based Conformal Prediction with Exact Conditional Coverage Guarantees&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Truthful Production Uncertainty in Electricity Markets: A Two-Stage Mechanism</p>
+      <p class="paper-authors">Shobhit Singhal, Lesia Mitridati, Licio Romao</p>
+      <p><em>arXiv:2604.02455</em>, 2026. Conference version accepted for presentation at CDC 2026.</p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2604.02455">arXiv abstract</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@misc&#123;SMR26pre,
+ howpublished  = &#123;arXiv:2604.02455&#125;,
+ author        = &#123;Singhal, Shobhit and Mitridati, Lesia and Romao, Licio&#125;,
+ note          = &#123;Conference version accepted for presentation at CDC 2026&#125;,
+ year          = &#123;2026&#125;,
+ url           = &#123;https://arxiv.org/abs/2604.02455&#125;,
+ title         = &#123;Truthful Production Uncertainty in Electricity Markets: A Two-Stage Mechanism&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Exact Recourse Functions for Aggregations of EVs Operating in Imbalance Markets</p>
+      <p class="paper-authors">Karan Mukhi, Licio Romao, Alessandro Abate</p>
+      <p><em>arXiv:2512.19473</em>, 2025. </p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2512.19473">arXiv abstract</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@misc&#123;MRA25,
+ howpublished  = &#123;arXiv:2512.19473&#125;,
+ author        = &#123;Mukhi, Karan and Romao, Licio and Abate, Alessandro&#125;,
+ year          = &#123;2025&#125;,
+ url           = &#123;https://arxiv.org/abs/2512.19473&#125;,
+ title         = &#123;Exact Recourse Functions for Aggregations of EVs Operating in Imbalance Markets&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
+~~~
+    <article class="paper">
+      <p class="paper-title">Distributed Markov Chain Monte Carlo Sampling based on the Alternating Direction Method of Multipliers</p>
+      <p class="paper-authors">Alexandros E. Tzikas, Licio Romao, Mert Pilanci, Alessandro Abate, Mykel J. Kochenderfer</p>
+      <p><em>arXiv:2401.15838</em>, 2024. </p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2401.15838">arXiv abstract</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@misc&#123;TRPAK24,
+ howpublished  = &#123;arXiv:2401.15838&#125;,
+ doi           = &#123;10.48550/ARXIV.2401.15838&#125;,
+ author        = &#123;Tzikas, Alexandros E. and Romao, Licio and Pilanci, Mert and Abate, Alessandro and Kochenderfer, Mykel J.&#125;,
+ year          = &#123;2024&#125;,
+ url           = &#123;https://arxiv.org/abs/2401.15838&#125;,
+ title         = &#123;Distributed Markov Chain Monte Carlo Sampling based on the Alternating Direction Method of Multipliers&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~

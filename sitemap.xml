@@ -2,26 +2,86 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
-    <loc>https://licioromao.github.io/user/pages/contact/index.html</loc>
-    <lastmod>2024-10-13</lastmod>
+    <loc>https://licioromao.com/pages/teaching/generative-ai-tools-for-research/index.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
-    <loc>https://licioromao.github.io/user/index.html</loc>
-    <lastmod>2024-10-18</lastmod>
+    <loc>https://licioromao.com/pages/awards/index.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
-    <loc>https://licioromao.github.io/user/pages/publications/index.html</loc>
-    <lastmod>2024-10-08</lastmod>
+    <loc>https://licioromao.com/pages/teaching/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>
 <url>
-    <loc>https://licioromao.github.io/user/pages/teaching/index.html</loc>
-    <lastmod>2024-10-07</lastmod>
+    <loc>https://licioromao.com/pages/teaching/b15-control-systems/index.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/pages/teaching/aims-modern-control-theory/index.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/pages/funding/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/pages/teaching/c20-linear-matrix-inequalities/index.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/pages/publications/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/pages/teaching/lego-football/index.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/pages/contact/index.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/pages/biography/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/pages/teaching/cyber-physical-security-in-power-systems/index.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://licioromao.com/pages/teaching/probabilistic-model-checking/index.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
 </url>

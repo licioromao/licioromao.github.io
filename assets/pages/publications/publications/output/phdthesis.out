@@ -1,0 +1,17 @@
+~~~
+    <article class="paper">
+      <p class="paper-title">Scalable and data-driven approaches to convex programming</p>
+      <p class="paper-authors">Licio Romao</p>
+      <p><em>University of Oxford</em>, 2021. 2021 IET Control and Automation Doctoral Dissertation Prize.</p>
+      <div class="paper-links"><a href="/assets/bibfiles/individual-pdf/Romao21.pdf">PDF</a></div>
+      <details class="citation"><summary>Bib</summary>
+        <pre>@phdthesis&#123;Romao21,
+ groups        = &#123;My papers&#125;,
+ school        = &#123;University of Oxford&#125;,
+ author        = &#123;Romao, Licio&#125;,
+ year          = &#123;2021&#125;,
+ title         = &#123;Scalable and data-driven approaches to convex programming&#125;
+&#125;</pre><button type="button" class="copy-btn">Copy</button>
+      </details>
+    </article>
+~~~
