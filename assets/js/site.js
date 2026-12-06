@@ -1,6 +1,5 @@
 const root = document.documentElement;
 const menu = document.getElementById('menu-button');
-const theme = document.getElementById('theme-button');
 
 root.classList.add('interactive');
 menu.addEventListener('click', () => {
@@ -11,21 +10,6 @@ document.querySelector('.sidebar').addEventListener('keydown', event => {
     menu.setAttribute('aria-expanded', 'false');
     menu.focus();
   }
-});
-
-function applyTheme(dark) {
-  root.classList.toggle('dark', dark);
-  theme.setAttribute('aria-pressed', String(dark));
-}
-try {
-  applyTheme(localStorage.getItem('theme') === 'dark-mode');
-} catch { /* Storage is optional. */ }
-theme.addEventListener('click', () => {
-  const dark = !root.classList.contains('dark');
-  applyTheme(dark);
-  try {
-    localStorage.setItem('theme', dark ? 'dark-mode' : 'light-mode');
-  } catch { /* Keep the selected appearance for this visit. */ }
 });
 
 document.addEventListener('click', async event => {

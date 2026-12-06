@@ -69,8 +69,20 @@ body {
 a { color: var(--link); text-decoration: none; }
 a:hover, a:focus-visible { text-decoration: underline; }
 button { font: inherit; color: var(--link); background: transparent; border: 1px solid var(--rule); cursor: pointer; }
-#theme-button { margin-top: 2rem; font-size: .85rem; }
-#theme-button[aria-pressed="true"] { border-color: var(--link); }
+#theme-button:not([hidden]) {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+}
+#theme-button:hover { background-color: var(--rail); }
+#theme-button:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+#theme-button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+#theme-button .sun, .dark #theme-button .moon { display: none; }
+.dark #theme-button .sun { display: block; }
 #menu-button { display: none; }
 .sidebar > .mobile-home { display: none; }
 main { min-width: 0; padding: 0 1rem 0 20px; line-height: 1.45; overflow-wrap: anywhere; }
@@ -89,7 +101,7 @@ li p { margin: 0 0 .3em; }
 .profile {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
+  align-items: start;
   gap: 20px;
   padding: 1em 0 2px 8px;
   line-height: 1.3;
@@ -98,7 +110,7 @@ li p { margin: 0 0 .3em; }
 .position-description {
   display: grid;
   align-self: stretch;
-  align-content: center;
+  align-content: end;
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -118,7 +130,19 @@ li p { margin: 0 0 .3em; }
 .dark .profile-note::before { filter: invert(1); }
 .profile h1 { font-size: 1em; line-height: inherit; margin: 0; padding: 0; }
 .profile p { margin: 0 0 1.3em; }
-.profile p:last-child { margin-bottom: 0; }
+.position-description > p:last-of-type { margin-bottom: 0; }
+.profile-quotation {
+  justify-self: end;
+  max-width: 39ch;
+  margin: 1rem 0 0;
+  text-align: right;
+}
+.profile-quotation blockquote {
+  margin: 0;
+  font: italic 1.05em/1.35 Georgia, serif;
+  text-wrap: balance;
+}
+.profile-quotation figcaption { margin-top: .25em; font-size: .88em; }
 img, iframe { max-width: 100%; }
 .publications .franklin-toc ol {
   display: flex;
@@ -181,7 +205,8 @@ img, iframe { max-width: 100%; }
   .layout { display: block; margin: 0; }
   .sidebar {
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    column-gap: .35rem;
     align-items: center;
     padding: .35rem 1rem;
     text-align: left;
@@ -230,7 +255,6 @@ img, iframe { max-width: 100%; }
     min-height: 44px;
   }
   .nav-group a { display: flex; }
-  #theme-button { grid-column: 1 / -1; justify-self: start; min-height: 44px; margin: 0; padding-inline: .75rem; }
   main { padding: 1rem; }
   main ul, main ol { padding-inline-start: 1.35rem; }
   .profile { display: flex; flex-direction: column; align-items: stretch; gap: .8rem; padding: 0; }
@@ -244,4 +268,23 @@ img, iframe { max-width: 100%; }
   .paper-links a { min-width: 44px; margin: 0; }
   .citation summary { min-width: 44px; min-height: 44px; padding-block: .65rem; }
   .citation .copy-btn { min-height: 44px; padding-inline: .8rem; }
+}
+@media (max-width: 680px) and (orientation: portrait) {
+  .profile { position: relative; isolation: isolate; background: var(--page); }
+  .position-description {
+    position: static;
+    isolation: auto;
+    overflow: visible;
+    background: transparent;
+  }
+  .profile-note { z-index: 0; mix-blend-mode: multiply; }
+  .position-description > :is(h1, p, figure) { z-index: 1; }
+}
+@media (orientation: landscape) and (max-height: 540px) and (pointer: coarse) {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    font-size: 93.75%;
+  }
+  body { font-size: 1rem; }
 }
