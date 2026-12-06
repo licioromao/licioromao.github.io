@@ -257,8 +257,8 @@ img, iframe { max-width: 100%; }
   .nav-group a { display: flex; }
   main { padding: 1rem; }
   main ul, main ol { padding-inline-start: 1.35rem; }
-  .profile { display: flex; flex-direction: column; align-items: stretch; gap: .8rem; padding: 0; }
-  .profile > img { width: 7rem; height: auto; }
+  .profile { --photo-width: 7rem; display: flex; flex-direction: column; align-items: stretch; gap: .8rem; padding: 0; }
+  .profile > img { width: var(--photo-width); height: auto; }
   .profile h1 { font-size: 1.25rem; }
   .profile p { line-height: 1.45; margin-bottom: .85rem; }
   .footnote-links { gap: .3rem; }
@@ -278,6 +278,15 @@ img, iframe { max-width: 100%; }
     background: transparent;
   }
   .profile-note { z-index: 0; mix-blend-mode: multiply; }
+  .profile-note::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto calc(var(--photo-width) + .5rem);
+    height: calc(var(--photo-width) * 247 / 194);
+    background: linear-gradient(to bottom, rgb(255 255 255 / .16) calc(100% - .5rem), white),
+      white url("/assets/pictures/egorov-portrait-detail.webp") left top / 100% auto no-repeat;
+  }
+  .dark .profile-note::after { filter: invert(1); }
   .position-description > :is(h1, p, figure) { z-index: 1; }
 }
 @media (orientation: landscape) and (max-height: 540px) and (pointer: coarse) {
