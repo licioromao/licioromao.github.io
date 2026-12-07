@@ -110,7 +110,7 @@ li p { margin: 0 0 .3em; }
 .position-description {
   display: grid;
   align-self: stretch;
-  align-content: end;
+  align-content: center;
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -131,18 +131,6 @@ li p { margin: 0 0 .3em; }
 .profile h1 { font-size: 1em; line-height: inherit; margin: 0; padding: 0; }
 .profile p { margin: 0 0 1.3em; }
 .position-description > p:last-of-type { margin-bottom: 0; }
-.profile-quotation {
-  justify-self: end;
-  max-width: 39ch;
-  margin: 1rem 0 0;
-  text-align: right;
-}
-.profile-quotation blockquote {
-  margin: 0;
-  font: italic 1.05em/1.35 Georgia, serif;
-  text-wrap: balance;
-}
-.profile-quotation figcaption { margin-top: .25em; font-size: .88em; }
 img, iframe { max-width: 100%; }
 .publications .franklin-toc ol {
   display: flex;
@@ -287,7 +275,7 @@ img, iframe { max-width: 100%; }
       white url("/assets/pictures/egorov-portrait-detail.webp") left top / 100% auto no-repeat;
   }
   .dark .profile-note::after { filter: invert(1); }
-  .position-description > :is(h1, p, figure) { z-index: 1; }
+  .position-description > :is(h1, p) { z-index: 1; }
 }
 @media (orientation: landscape) and (max-height: 540px) and (pointer: coarse) {
   html {
